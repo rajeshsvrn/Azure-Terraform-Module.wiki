@@ -10,6 +10,8 @@ How to find tenant id and object id
 
 
 
+4. Note down the both id and pass it as a string in the terraform.tfvars file like below
 
+![image](https://user-images.githubusercontent.com/8603964/173817511-6d03e7cf-95ed-4e1b-9a39-ccc07dbe24cb.png)
 
 
